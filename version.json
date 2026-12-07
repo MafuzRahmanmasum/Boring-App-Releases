@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "4.8",
+  "versionCode": 14,
+  "versionName": "4.9",
   "minVersionCode": 13,
   "forceUpdate": false,
-  "changelog": "- Boring v4.8 release\n- In-app updater connected to MafuzRahmanmasum/Boring-App-Releases",
-  "downloadUrl": "https://github.com/MafuzRahmanmasum/Boring-App-Releases/releases/download/v4.8/Boring-v4.8.apk"
+  "changelog": "- Boring v4.9 optimization release\n- Faster startup, pooled networking & smoother playback\n- Lower battery/disk usage on downloads and PiP stability fixes\n- Updated credits in Settings",
+  "downloadUrl": "https://github.com/MafuzRahmanmasum/Boring-App-Releases/releases/download/v4.9/Boring-v4.9.apk"
 }
