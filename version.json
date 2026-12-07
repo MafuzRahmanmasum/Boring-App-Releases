@@ -1,0 +1,8 @@
+{
+  "versionCode": 13,
+  "versionName": "4.8",
+  "minVersionCode": 13,
+  "forceUpdate": false,
+  "changelog": "- Boring v4.8 release\n- In-app updater connected to MafuzRahmanmasum/Boring-App-Releases",
+  "downloadUrl": "https://github.com/MafuzRahmanmasum/Boring-App-Releases/releases/download/v4.8/Boring-v4.8.apk"
+}
